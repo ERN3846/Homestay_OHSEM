@@ -1,0 +1,15 @@
+body {
+    background-color: palevioletred;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    margin: 0;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+    <div class="main">
+        <h3 class="Title">OHSEM HOMESTAY</h3>
+        <div class="inside">
+            <h3 class="signup">SIGN UP</h3>
+            <form action="php/signup.php" method="post" class="signup">
+                <table>
+                    <tr>
+                        <td><img src="img/lock.png" alt="Lock Icon" style="width: 30px;"></td>
+                        <td><input type="text" name="name_form" placeholder="Name" required></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/user.png" alt="User Icon" style="width: 30px;"></td>
+                        <td><input type="text" name="username_form" placeholder="Username" required></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/lock.png" alt="Lock Icon" style="width: 30px;"></td>
+                        <td><input type="text" name="ic_form" placeholder="IC Number" required></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/lock.png" alt="Lock Icon" style="width: 30px;"></td>
+                        <td><input type="text" name="email_form" placeholder="Email Adrress" required></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/lock.png" alt="Lock Icon" style="width: 30px;"></td>
+                        <td><input type="text" id="phone" name="phone_form" placeholder="Phone Number" required></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/lock.png" alt="Lock Icon" style="width: 30px;"></td>
+                        <td><input type="password" name="password_form" placeholder="Password" required></td>
+                    </tr>
+                </table>
+                <button class="save" type="submit">Sign Up</button>
+                <button class="login" type="button" onclick="window.location='php/clientlogin.php'">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('phone').addEventListener('input', function (e) {
+            let value = e.target.value;
+            e.target.value = value.replace(/\D/, ''); // Remove non-digit characters
+        });
+    </script>
+</body>
+
+</html>

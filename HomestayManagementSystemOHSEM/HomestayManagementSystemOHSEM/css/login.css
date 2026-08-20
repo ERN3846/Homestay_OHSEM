@@ -1,0 +1,132 @@
+body{
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #7c0a8e, #be6784);
+}
+
+div.main {
+    width: 800px;
+    height: 600px;
+    margin: 20px auto;
+    margin-top: 10vh;
+    position: relative;
+    background-image: url(../img/background.jpg);
+    background-size: 800px;
+    border-radius: 15px 15px 15px 15px;
+}
+
+div.inside {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+
+    padding: 5px 22px;
+    border-radius: 10px 10px 0 0;
+    margin: 20px auto 0px;
+    background-color: rgb(199, 50, 124);
+}
+
+h3.title {
+    margin-top: 30px;
+    font-size: 24px;
+    border-radius: 0px;
+    padding: 15px;
+}
+
+form {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 10px;
+    text-align: center;
+    color: black;
+
+    padding: 20px;
+    border: 2px solid rgb(199, 50, 124);
+    border-radius: 0px 0px 10px 10px;
+    margin: 0px auto;
+    background-color: lightpink;
+}
+
+form.login,
+h3.login {
+    width: 250px;
+    margin: 0px auto 0px;
+}
+
+form.signup,
+h3.signup {
+    width: 250px;
+}
+
+input[type="text"].readonly {
+    background-color: lightgray;
+    color: gray;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    padding: 5px;
+    margin: 5px;
+}
+
+table {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 11px;
+    text-align: center;
+    color: darkolivegreen;
+
+    width: 90px;
+    padding: 7px 8px 7px 40px; 
+    border: 1px solid darkolivegreen;
+    border-radius: 7px;
+    margin-top: 10px;
+    background-repeat: no-repeat;
+    background-position: 8px;
+    cursor: pointer;
+}
+
+button.save,
+button.login,
+button.signup {
+    background-size: 24px;
+    height: 40px;
+    width: auto;
+    padding-right: 15px;
+}
+
+button:hover {
+    background-color: darkgray;
+}
+
+button.login {
+    background-image: url(../img/log-in.png);
+}
+
+button.signup {
+    background-image: url(../img/log-out.png);
+}
+
+button.save {
+    background-image: url(../img/save.png);
+}

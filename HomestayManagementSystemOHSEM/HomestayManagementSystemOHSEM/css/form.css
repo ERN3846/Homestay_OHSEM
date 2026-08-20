@@ -1,0 +1,176 @@
+body {
+    background-image: url(../img/background.jpg); 
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-size: 14px; 
+    font-weight: bold; 
+    text-align: center;
+    color: white;
+
+    padding: 5px 22px;
+    border-radius: 10px 10px 0 0; 
+    margin: 20px auto 0px;
+    background-color: rgb(199, 50, 124);
+}
+
+h3.title {
+    margin-top: 30px; 
+    font-size: 24px; 
+    border-radius: 0px; 
+    padding: 15px;
+}
+
+form {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-weight: bold; 
+    font-size: 10px; 
+    text-align: center;
+    color: black;
+
+    padding: 20px;
+    border: 2px solid rgb(199, 50, 124); 
+    border-radius: 0px 0px 10px 10px; 
+    margin: 0px auto;
+    background-color: lightpink;
+}
+
+form.login, h3.login {
+    width: 250px;
+}
+
+form.signup, h3.signup {
+    width: 250px;
+}
+
+form.booking, h3.booking {
+    width: 300px;
+}
+
+form.client, h3.client {
+    width: 300px;
+}
+
+form.import, h3.import {
+    width: 350px;
+}
+
+form.homestay, h3.homestay {
+    width: 330px;
+}
+
+input[type="text"].readonly {
+    background-color: lightgray; 
+    color: gray;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"], select {
+    padding: 5px; 
+    margin: 5px;
+}
+
+input[type="submit"] {
+    width: 80px; 
+    margin: 5px; 
+    padding: 5px;
+}
+
+table {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-size: 12px;
+}
+
+.button-container {
+    text-align: center; 
+    margin-top: 10px; 
+}
+
+button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-weight: bold; 
+    font-size: 11px;
+    text-align: center;
+    color: darkolivegreen;
+
+    width: 90px;
+    padding: 7px 8px 7px 40px; 
+    border: 1px solid darkolivegreen; 
+    border-radius: 7px; 
+    margin-top: 10px; 
+    background-repeat: no-repeat;
+    background-position: 8px;
+    cursor: pointer;
+}
+
+button.save,
+button.update,
+button.login,
+button.signup,
+button.booking,
+button.import,
+button.add,
+button.display {
+    background-size: 24px; 
+    height: 40px;          
+    width: auto;           
+    padding-right: 15px; 
+}
+
+button.red,
+button.blue,
+button.green,
+button.black {
+    color: white; 
+    padding: 7px 7px 7px 7px; 
+}
+
+button:hover {
+    background-color: darkgray;
+}
+
+button.update {
+    background-image: url(../img/update.png);
+}
+
+button.login {
+    background-image: url(../img/log-in.png);
+}
+
+button.signup {
+    background-image: url(../img/log-out.png);
+}
+
+button.save {
+    background-image: url(../img/save.png);
+}
+
+button.booking {
+    background-image: url(../img/save.png);
+}
+
+button.import {
+    background-image: url(../img/import.png);
+}
+
+button.add {
+    background-image: url(../img/save.png);
+}
+
+button.red {
+    background-color: red;
+}
+
+button.blue {
+    background-color: blue;
+}
+
+button.green {
+    background-color: green;
+}
+
+button.black {
+    background-color: black;
+}

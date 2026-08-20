@@ -1,0 +1,54 @@
+body {
+    background-color: pink;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+
+    padding: 5px;
+    background-color: palevioletred;
+    border-radius: 5px;
+}
+
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    color: rgb(190, 45, 93);
+}
+
+ul {
+    list-style: none;
+    padding: 0px;
+}
+
+a {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: left;
+    color: white;
+
+    width: 140px;
+    padding: 9px;
+    margin-bottom: 5px;
+    border-radius: 15px 15px 15px 15px;
+    background-color: rgb(190, 45, 93);
+
+    display: block;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: lightcoral;
+    background-image: url(../img/arrow.png);
+    background-repeat: no-repeat;
+    background-position: 6px 6px;
+}

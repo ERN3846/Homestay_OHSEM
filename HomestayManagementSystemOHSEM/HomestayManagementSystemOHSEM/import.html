@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import Data</title>
+    <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+    <div class="container">
+        <h3 class="import">IMPORT DATA</h3>
+        <form action="php/import.php" method="post" enctype="multipart/form-data" class="import">
+            <table>
+                <tr>
+                    <td>Time Table: </td>
+                    <td style="text-align: left;">
+                        <select name="tablename">
+                            <option value="homestay">Homestay</option>
+                            <option value="client">Client</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>File Name: </td>
+                    <td><input type="file" name="filename" accept=".csv,.txt"></td>
+                </tr>
+            </table>
+            <button style="padding: 7px 8px 7px 40px;" class="import" type="submit">Import</button>
+        </form>
+    </div>
+</body>
+
+</html>

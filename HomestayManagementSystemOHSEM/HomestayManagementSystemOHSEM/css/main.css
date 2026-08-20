@@ -1,0 +1,76 @@
+body{
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #7c0a8e, #be6784);
+}
+
+div {
+    width: 800px;
+    height: 600px;
+    margin: 20px auto;
+}
+
+iframe.header {
+    width: 794px;
+    height: 50px;
+    border: none;
+    border-radius: 15px 15px 0 0;
+    float: left;
+    margin-top: 10vh;
+}
+
+iframe.menu {
+    clear : left;
+    float: left;
+    position: relative;
+    top: -2px;
+    border: none;
+    border-radius: 0 0 0 15px;
+    width: 180px;
+    height: 500px;
+    border-left: 2px solid palevioletred;
+    border-bottom: 2px solid palevioletred;
+}
+
+iframe.content {
+    float: left;
+    position: relative;
+    top: -2px;
+    border: none;
+    border-radius: 0 0 15px 0;
+    width: 610px;
+    height: 500px;
+    border-left: 2px solid palevioletred;
+    border-bottom: 2px solid palevioletred;
+}
+
+button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-weight: bold; 
+    font-size: 11px;
+    text-align: center;
+    color: darkolivegreen;
+
+    width: 90px;
+    padding: 7px 8px 7px 40px; 
+    border: 1px solid darkolivegreen; 
+    border-radius: 7px; 
+    margin-top: 10px; 
+    background-repeat: no-repeat;
+    background-position: 8px;
+    cursor: pointer;
+}
+
+button.save,
+button.update,
+button.login,
+button.signup,
+button.booking,
+button.import,
+button.add,
+button.display {
+    background-size: 24px; 
+    height: 40px;          
+    width: auto;           
+    padding-right: 15px; 
+}

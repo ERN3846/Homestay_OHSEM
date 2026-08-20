@@ -1,0 +1,82 @@
+body {
+    background-image: url(../img/background.jpg);
+}
+
+table {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-size: 12px; 
+    font-weight: normal; 
+    text-align: center;
+    
+    width: 590px; 
+    margin: 0px;
+    border-collapse: collapse;
+}
+
+caption {
+    font-size: 20px; 
+    font-weight: bold; 
+    color : darkviolet;
+    padding : 8px;
+}
+
+td,th {
+    padding: 8px;
+    border: 2px solid purple;
+}
+
+td img {
+    width: 20px; 
+    height: auto; 
+}
+
+tr:nth-child(odd) {
+    background-color: thistle;
+}
+
+tr:nth-child(even) {
+    background-color: lavender;
+}
+
+th {
+    font-weight: bold;
+    color: white; 
+    background-color: darkviolet;
+}
+    
+button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-weight: bold; 
+    font-size: 11px;
+    text-align: center;
+    color: darkolivegreen;
+
+    width: 90px;
+    padding: 7px 8px 7px 40px; 
+    border: 1px solid darkolivegreen; 
+    border-radius: 7px; 
+    margin-top: 10px; 
+    background-repeat: no-repeat;
+    background-position: 8px;
+    cursor: pointer;
+}
+
+button.display,
+button.print {
+    background-size: 24px; 
+    height: 40px;          
+    width: auto;           
+    padding-right: 15px; 
+}
+    
+button.print {
+    background-image: url(../img/printer.png);
+}
+
+button.display {
+    background-image: url(../img/monitor.png);
+}
+    
+button:hover {
+    background-color: darkgray;
+}
